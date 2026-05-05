@@ -64,5 +64,4 @@ streamlit run app.py
 ---
 
 ## 👤 Author
-**Your Name**  
-KHAWAJA MUHAMMAD HAROON
+**Haroon Aziz**  
